@@ -1,0 +1,10 @@
+# Runtime serving dependencies for LLM-Prop API (Docker / production serving)
+# On CPU-only Docker hosts, install CPU PyTorch wheels first in Dockerfile.
+torch>=2.3
+transformers>=4.44
+tokenizers>=0.19
+sentencepiece>=0.2
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+numpy>=1.26

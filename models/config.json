@@ -1,0 +1,19 @@
+{
+  "property": "band_gap",
+  "task_type": "regression",
+  "unit": "eV",
+  "backbone": "t5-small",
+  "pretrained": true,
+  "pooling": "cls",
+  "drop_rate": 0.2,
+  "preprocessing_strategy": "no_stopwords_without_numbers",
+  "prepend_cls": true,
+  "max_length": 888,
+  "label_norm": "z_norm",
+  "vocab_size": 32103,
+  "num_parameters": 35318529,
+  "best_epoch": 5,
+  "best_val_metric": 0.7448023014792333,
+  "mlflow_run_id": "4592645dc0f54799b3949ad11b61cc67",
+  "data_source": "sample"
+}
